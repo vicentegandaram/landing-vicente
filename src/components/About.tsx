@@ -7,32 +7,28 @@ export default function About() {
             <h2 className="text-4xl font-bold text-dark mb-6">
               Sobre <span className="text-primary">mí</span>
             </h2>
-            <p className="text-lg text-slate-600 mb-4">
-              Soy estudiante de la Universidad Adolfo Ibáñez con una pasión innata 
-              por el emprendimiento y la innovación. Me especializo en identificar 
-              problemas y crear soluciones creativas que generen valor real.
-            </p>
             <p className="text-lg text-slate-600 mb-6">
-              Mi objetivo es combinar mi formación académica con habilidades prácticas 
-              para desarrollar proyectos que marquen la diferencia en el mundo empresarial 
-              y social.
+              Cuento con experiencia optimizando KPIs en multinacionales como Anglo American y 
+              escalando procesos de ventas B2B mediante herramientas CRM y análisis de datos para 
+              maximizar la eficiencia y el crecimiento. Lidero proyectos independientes desarrollando 
+              modelos de negocio desde cero.
             </p>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-slate-50 p-4 rounded-lg">
                 <p className="font-semibold text-dark">Educación</p>
-                <p className="text-slate-600 text-sm">UAI - Administración</p>
+                <p className="text-slate-600 text-sm">MSc Innovation (UAI) - Cursando</p>
               </div>
               <div className="bg-slate-50 p-4 rounded-lg">
                 <p className="font-semibold text-dark">Ubicación</p>
                 <p className="text-slate-600 text-sm">Santiago, Chile</p>
               </div>
               <div className="bg-slate-50 p-4 rounded-lg">
-                <p className="font-semibold text-dark">Intereses</p>
-                <p className="text-slate-600 text-sm">Tech, Startups, Innovación</p>
+                <p className="font-semibold text-dark">Experiencia</p>
+                <p className="text-slate-600 text-sm">Anglo American, Ad Influence</p>
               </div>
               <div className="bg-slate-50 p-4 rounded-lg">
-                <p className="font-semibold text-dark">Objetivo</p>
-                <p className="text-slate-600 text-sm">Crear impacto positivo</p>
+                <p className="font-semibold text-dark">Enfoque</p>
+                <p className="text-slate-600 text-sm">Tech & Business Strategy</p>
               </div>
             </div>
           </div>
@@ -42,7 +38,7 @@ export default function About() {
               <div className="space-y-4">
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span>Gestión de Proyectos</span>
+                    <span>CRM Automation</span>
                     <span>90%</span>
                   </div>
                   <div className="h-2 bg-white/20 rounded-full">
@@ -51,7 +47,7 @@ export default function About() {
                 </div>
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span>Desarrollo Web</span>
+                    <span>Análisis de Datos</span>
                     <span>85%</span>
                   </div>
                   <div className="h-2 bg-white/20 rounded-full">
@@ -60,16 +56,16 @@ export default function About() {
                 </div>
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span>Business Strategy</span>
-                    <span>80%</span>
+                    <span>React / Node.js / Python</span>
+                    <span>75%</span>
                   </div>
                   <div className="h-2 bg-white/20 rounded-full">
-                    <div className="h-2 bg-white rounded-full" style={{width: '80%'}}></div>
+                    <div className="h-2 bg-white rounded-full" style={{width: '75%'}}></div>
                   </div>
                 </div>
                 <div>
                   <div className="flex justify-between mb-2">
-                    <span>Comunicación</span>
+                    <span>Estrategia B2B</span>
                     <span>95%</span>
                   </div>
                   <div className="h-2 bg-white/20 rounded-full">

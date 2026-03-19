@@ -21,7 +21,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-white/70">Email</p>
-                    <p className="font-medium">vicente.gandara@uai.cl</p>
+                    <p className="font-medium">vigentegandaram@gmail.com</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
@@ -35,11 +35,20 @@ export default function Contact() {
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center">
+                    📱
+                  </div>
+                  <div>
+                    <p className="text-sm text-white/70">Teléfono</p>
+                    <p className="font-medium">+56 9 2610 9014</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center">
                     💼
                   </div>
                   <div>
                     <p className="text-sm text-white/70">LinkedIn</p>
-                    <p className="font-medium">linkedin.com/in/vicentegandara</p>
+                    <p className="font-medium">linkedin.com/in/vicentegandaram</p>
                   </div>
                 </div>
               </div>
